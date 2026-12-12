@@ -56,7 +56,7 @@ def get_token() -> str:
 
 
 TOKEN = get_token()
-session = AiohttpSession(proxy="http://127.0.0.1:7890")
+session = AiohttpSession(proxy="http://proxy.server:3128")
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
 
