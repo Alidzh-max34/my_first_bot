@@ -11,6 +11,7 @@ from aiogram.fsm.context import FSMContext
 from aiogram.fsm.state import State, StatesGroup
 from aiogram.types import InlineKeyboardButton, InlineKeyboardMarkup
 from dotenv import load_dotenv
+from aiogram.client.session.aiohttp import AiohttpSession
 
 
 logging.basicConfig(
@@ -55,6 +56,7 @@ def get_token() -> str:
 
 
 TOKEN = get_token()
+session = AiohttpSession(proxy="http://127.0.0.1:7890")
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
 
